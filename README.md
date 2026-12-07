@@ -1,2 +1,2 @@
-# sarah-weddings
-Pacific Northwest Wedding Officiant Services
+# Sarah Clark — Wedding website development preview
+Upload the contents of this directory to the repository root. Open index.html locally to preview. All paths are relative. The inquiry dialog prepares a local copyable request; no email, booking service, or backend is connected. Confirm pricing, photographer link, permissions, credentials, and production hosting before launch. Ceremony illustrations are cropped from the supplied concept; the hero uses the supplied original portrait rather than a flattened mockup. Replace these with approved standalone photos as desired.
